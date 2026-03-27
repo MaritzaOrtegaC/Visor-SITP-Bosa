@@ -1,0 +1,3406 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1700065,
+          4.6269914
+        ]
+      },
+      "properties": {
+        "id": 1863864345,
+        "name": "Avenida Villavicencio",
+        "route_ref": "111, G501, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1715853,
+          4.6135866
+        ]
+      },
+      "properties": {
+        "id": 2232579186,
+        "name": "Br. Casablanca",
+        "route_ref": "111, 579, C15, E16A",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1739168,
+          4.6140306
+        ]
+      },
+      "properties": {
+        "id": 2232579198,
+        "name": "Br. Casablanca",
+        "route_ref": "10-1, C135, C15, G502",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1622743,
+          4.5974574
+        ]
+      },
+      "properties": {
+        "id": 2439962055,
+        "name": "Urb. Gecolsa",
+        "route_ref": "10-4, 166, 731, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1615464,
+          4.6088486
+        ]
+      },
+      "properties": {
+        "id": 2439962056,
+        "name": "Urb. Lago de Timiza",
+        "route_ref": "111, 166, E16A, G504",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1613833,
+          4.6121374
+        ]
+      },
+      "properties": {
+        "id": 2439962057,
+        "name": "Br. Nuevo Timiza",
+        "route_ref": "C135, E16A",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1632364,
+          4.6161708
+        ]
+      },
+      "properties": {
+        "id": 2439962058,
+        "name": "Paradero CL 59 Sur - KR 86",
+        "route_ref": "111, 731, C135, C15, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.166362,
+          4.6213605
+        ]
+      },
+      "properties": {
+        "id": 2439962059,
+        "name": "Paradero CL 59 Sur - KR 91",
+        "route_ref": "10-1, 579, C15, G501",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.168937,
+          4.6297187
+        ]
+      },
+      "properties": {
+        "id": 2439962063,
+        "name": "Centro Comercial Milenio Plaza Av. C. De Cali - Cl 42f Sur",
+        "route_ref": "10-4, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1637652,
+          4.6146428
+        ]
+      },
+      "properties": {
+        "id": 2501785532,
+        "name": "Br. Nuevo Timiza",
+        "route_ref": "10-2, 166, C15, G501, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1696466,
+          4.613813
+        ]
+      },
+      "properties": {
+        "id": 2501785597,
+        "name": "Br. Pastrana",
+        "route_ref": "10-3, 731",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1714585,
+          4.6132893
+        ]
+      },
+      "properties": {
+        "id": 2501785610,
+        "name": "Br. Catalina",
+        "route_ref": "10-3, G505, G512, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1666213,
+          4.6139957
+        ]
+      },
+      "properties": {
+        "id": 2501785637,
+        "name": "Br. Catalina",
+        "route_ref": "10-3, 166, G501, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1621277,
+          4.6155163
+        ]
+      },
+      "properties": {
+        "id": 2501785642,
+        "name": "C. Kennedy",
+        "route_ref": "10-4, 579, C15, G503",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1840551,
+          4.6399127
+        ]
+      },
+      "properties": {
+        "id": 3416898071,
+        "name": "Alimentador: Porvenir 9-8",
+        "route_ref": "10-3, C135, C15, E16A, G504",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1680952,
+          4.6175941
+        ]
+      },
+      "properties": {
+        "id": 3420868277,
+        "name": "Paradero Av. C. de Cali - KR 91",
+        "route_ref": "10-1, 10-4",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1676696,
+          4.6160264
+        ]
+      },
+      "properties": {
+        "id": 3420868312,
+        "name": "Paradero CL 73 Sur - KR 94",
+        "route_ref": "G501, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.185768,
+          4.6381205
+        ]
+      },
+      "properties": {
+        "id": 3755336639,
+        "name": "Paradero Av. C. de Cali - KR 94",
+        "route_ref": "111, 731",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1685022,
+          4.6063247
+        ]
+      },
+      "properties": {
+        "id": 3755373777,
+        "name": "Paradero CL 65 Sur - KR 91",
+        "route_ref": "G502, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1865728,
+          4.6386173
+        ]
+      },
+      "properties": {
+        "id": 3755795744,
+        "name": "Paradero Av. C. de Cali - KR 91",
+        "route_ref": "10-4, 166, G501, G505, G512",
+        "network": "SITP",
+        "operator": "transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1866089,
+          4.6399393
+        ]
+      },
+      "properties": {
+        "id": 3755818110,
+        "name": "SITP El Porvenir",
+        "route_ref": "10-2, 10-4, 579, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1776991,
+          4.6299374
+        ]
+      },
+      "properties": {
+        "id": 3757489622,
+        "name": "Paradero de Alimentadores Transmilenio",
+        "route_ref": "731, G501, G504",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.2132099,
+          4.6143676
+        ]
+      },
+      "properties": {
+        "id": 3886529612,
+        "name": "Paradero CL 59 Sur - KR 97 B",
+        "route_ref": "10-1, C15, G512",
+        "network": "SiTP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.2141451,
+          4.6143467
+        ]
+      },
+      "properties": {
+        "id": 3886529613,
+        "name": "Paradero Av. C. de Cali - KR 91",
+        "route_ref": "10-3, 111",
+        "network": "SITP",
+        "operator": "ETIB-Consorcio Express",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.2038575,
+          4.609954
+        ]
+      },
+      "properties": {
+        "id": 3886529617,
+        "name": "Paradero Av. Tintal - KR 91",
+        "route_ref": "10-1, 10-4, G505, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.2011403,
+          4.6085158
+        ]
+      },
+      "properties": {
+        "id": 3886529619,
+        "name": "Paradero Av. C. de Cali - KR 86",
+        "route_ref": "10-2, 10-3, 111",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.2010094,
+          4.6091613
+        ]
+      },
+      "properties": {
+        "id": 3886529620,
+        "name": "Paradero CL 63 Sur - KR 86",
+        "route_ref": "G501, G503, G504, G505",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.205465,
+          4.6099272
+        ]
+      },
+      "properties": {
+        "id": 3886529624,
+        "name": "Paradero Av. C. de Cali - KR 94",
+        "route_ref": "C135, G502, G504",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Desvío temporal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.2139911,
+          4.6142367
+        ]
+      },
+      "properties": {
+        "id": 3886545792,
+        "name": "Paradero CL 59 Sur - KR 86",
+        "route_ref": "10-4, C135, G502, G505, G512",
+        "network": "SITP",
+        "operator": "ETIB",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Mantenimiento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.2138892,
+          4.6142528
+        ]
+      },
+      "properties": {
+        "id": 3886545793,
+        "name": "Paradero CL 65 Sur - KR 80",
+        "route_ref": "10-4, 579, G501, G503",
+        "network": "SITP",
+        "operator": "ETIB",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1626763,
+          4.6229138
+        ]
+      },
+      "properties": {
+        "id": 3902469628,
+        "name": "Parque Metropolitano",
+        "route_ref": "10-2, 579",
+        "network": "co:dc:sitp",
+        "operator": "SITP",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1675702,
+          4.6201884
+        ]
+      },
+      "properties": {
+        "id": 3902469632,
+        "name": "Salón Comunal Calarcá",
+        "route_ref": "10-2, 111, C15, G505",
+        "network": "co:dc:sitp",
+        "operator": "SITP",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.177722,
+          4.6280036
+        ]
+      },
+      "properties": {
+        "id": 4113020793,
+        "name": "Betania",
+        "route_ref": "10-4, 111, E16A, G502, G505",
+        "network": "SITP",
+        "operator": "SITP",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1770591,
+          4.6268605
+        ]
+      },
+      "properties": {
+        "id": 4113226725,
+        "name": "Alameda San José",
+        "route_ref": "10-1, 10-2, 10-4, C15, P24",
+        "network": "SITP",
+        "operator": "SITP",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1915144,
+          4.6357221
+        ]
+      },
+      "properties": {
+        "id": 4682406892,
+        "name": "SITP Br Villa Esmeralda",
+        "route_ref": "10-3, 111, G505",
+        "network": "SITP",
+        "operator": "Cll 56F sur - Kr 94C",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1924546,
+          4.6288891
+        ]
+      },
+      "properties": {
+        "id": 4682406893,
+        "name": "SITP Colegio Santiago de las Atalayas",
+        "route_ref": "10-1, 10-2",
+        "network": "SITP",
+        "operator": "CL 59C Sur - KR 89A",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1949215,
+          4.6289479
+        ]
+      },
+      "properties": {
+        "id": 4682473691,
+        "name": "Paradero CL 65 Sur - KR 80",
+        "route_ref": "10-3, P24",
+        "network": "SITP",
+        "operator": "Av. Tintal - CL 59C Sur",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1683437,
+          4.5956003
+        ]
+      },
+      "properties": {
+        "id": 4682473901,
+        "name": "Br. Olarte",
+        "route_ref": "10-3, 731, G502",
+        "network": "SITP",
+        "operator": "Auto Sur - KR 73",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1908404,
+          4.634876
+        ]
+      },
+      "properties": {
+        "id": 4682492989,
+        "name": "SITP Br. Villa Esmeralda",
+        "route_ref": "10-3, P24",
+        "network": "SITP",
+        "operator": "Cll 56F sur - Kr 93C",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1727595,
+          4.5966265
+        ]
+      },
+      "properties": {
+        "id": 4696357291,
+        "name": "Cementerio Jardines de Apogeo",
+        "route_ref": "10-1, 111",
+        "network": "SITP",
+        "operator": "Auto Sur TV 74",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.177441,
+          4.598994
+        ]
+      },
+      "properties": {
+        "id": 4696405890,
+        "name": "Cementerio Jardines del Apogeo",
+        "route_ref": "G501, G504",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1673247,
+          4.588691
+        ]
+      },
+      "properties": {
+        "id": 5898061485,
+        "name": "Barlovento",
+        "route_ref": "10-3, 10-4, 166, 731, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1650458,
+          4.5884284
+        ]
+      },
+      "properties": {
+        "id": 5898061486,
+        "name": "Ismael Perdomo",
+        "route_ref": "C135, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1717809,
+          4.6379672
+        ]
+      },
+      "properties": {
+        "id": 6053093030,
+        "name": "Paradero CL 63 Sur - KR 89",
+        "route_ref": "10-2, 731, G501, G504",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1989604,
+          4.6287809
+        ]
+      },
+      "properties": {
+        "id": 6053202922,
+        "name": "San Bernardino XVIII",
+        "route_ref": "C135, G504",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1703793,
+          4.6346317
+        ]
+      },
+      "properties": {
+        "id": 6069445458,
+        "name": "Paradero Av. C. de Cali - KR 86",
+        "route_ref": "C135, E16A, G505",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Desvío temporal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1620564,
+          4.6116742
+        ]
+      },
+      "properties": {
+        "id": 8023175084,
+        "name": "Br. Nuevo Timiza",
+        "route_ref": "10-1, 579, C135, E16A",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Desvío temporal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1618197,
+          4.6116314
+        ]
+      },
+      "properties": {
+        "id": 8023185811,
+        "name": "Lagos de Timiza II",
+        "route_ref": "C15, E16A, G501, G504, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1641659,
+          4.6138009
+        ]
+      },
+      "properties": {
+        "id": 8023185917,
+        "name": "Pastranita II Sector",
+        "route_ref": "579, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1641948,
+          4.6140376
+        ]
+      },
+      "properties": {
+        "id": 8023185924,
+        "name": "Br. Nuevo Timiza",
+        "route_ref": "10-1, 10-2, 579, G503, G505",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1635417,
+          4.6147185
+        ]
+      },
+      "properties": {
+        "id": 8023185956,
+        "name": "Br. Nuevo Timiza",
+        "route_ref": "10-1, 111, C135, C15",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1617276,
+          4.6139855
+        ]
+      },
+      "properties": {
+        "id": 8037963877,
+        "name": "Br. Timiza",
+        "route_ref": "10-1, 166, C15, G505, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Mantenimiento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1622436,
+          4.611174
+        ]
+      },
+      "properties": {
+        "id": 8037963878,
+        "name": "Lagos de Timiza II",
+        "route_ref": "10-2, 111",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1622249,
+          4.6107969
+        ]
+      },
+      "properties": {
+        "id": 8037963879,
+        "name": "Br. Jaqueline",
+        "route_ref": "10-4, 166, C135, G503, G505",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1611555,
+          4.610769
+        ]
+      },
+      "properties": {
+        "id": 8037963880,
+        "name": "Br. Lagos de Timiza",
+        "route_ref": "731, G505, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1620685,
+          4.6089652
+        ]
+      },
+      "properties": {
+        "id": 8037963881,
+        "name": "Br. Timiza B",
+        "route_ref": "111, 579, C15, E16A",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1621479,
+          4.6088768
+        ]
+      },
+      "properties": {
+        "id": 8037963882,
+        "name": "Lago Timiza II Etapa",
+        "route_ref": "10-3, G501, G503, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1613213,
+          4.6087976
+        ]
+      },
+      "properties": {
+        "id": 8037963883,
+        "name": "Br. Timiza B",
+        "route_ref": "731, G501, G512, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1634788,
+          4.610236
+        ]
+      },
+      "properties": {
+        "id": 8037972695,
+        "name": "Br. Jaqueline",
+        "route_ref": "C15, E16A, G502",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1635582,
+          4.6097589
+        ]
+      },
+      "properties": {
+        "id": 8037972696,
+        "name": "Br. Jaqueline",
+        "route_ref": "10-2, C135, G504",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1646744,
+          4.6084974
+        ]
+      },
+      "properties": {
+        "id": 8037972697,
+        "name": "Br. Perpetuo Socorro",
+        "route_ref": "C15, E16A",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1648401,
+          4.6083694
+        ]
+      },
+      "properties": {
+        "id": 8037972698,
+        "name": "Br. Perpetuo Socorro",
+        "route_ref": "G512, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1620428,
+          4.6026648
+        ]
+      },
+      "properties": {
+        "id": 8037972699,
+        "name": "Br. Olarte",
+        "route_ref": "10-1, 10-2, 111",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1617673,
+          4.6031024
+        ]
+      },
+      "properties": {
+        "id": 8037972700,
+        "name": "Br. Villa del Río",
+        "route_ref": "10-3, 731, C135, E16A, G501",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1621876,
+          4.6007656
+        ]
+      },
+      "properties": {
+        "id": 8037972701,
+        "name": "Br. Olarte",
+        "route_ref": "10-1, 579, E16A, G501, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1619518,
+          4.6007795
+        ]
+      },
+      "properties": {
+        "id": 8037972702,
+        "name": "Br. Villa del Río",
+        "route_ref": "10-3, G502, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Mantenimiento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1611532,
+          4.599809
+        ]
+      },
+      "properties": {
+        "id": 8037972703,
+        "name": "Br. Villa del Río",
+        "route_ref": "166, G505",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Desvío temporal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1610178,
+          4.5995995
+        ]
+      },
+      "properties": {
+        "id": 8037972704,
+        "name": "Br. Villa del Río II Sector",
+        "route_ref": "579, C15, G501",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1635652,
+          4.5997159
+        ]
+      },
+      "properties": {
+        "id": 8037972705,
+        "name": "Br. Olarte",
+        "route_ref": "C135, C15, E16A",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1640532,
+          4.5994785
+        ]
+      },
+      "properties": {
+        "id": 8037972706,
+        "name": "Urb. Olarte",
+        "route_ref": "111, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1663696,
+          4.5996135
+        ]
+      },
+      "properties": {
+        "id": 8037972707,
+        "name": "Br. Olarte",
+        "route_ref": "10-1, 166, G501, G503, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.16616,
+          4.5994617
+        ]
+      },
+      "properties": {
+        "id": 8037972708,
+        "name": "Br. Olarte",
+        "route_ref": "166, 731, G505",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1675003,
+          4.5971343
+        ]
+      },
+      "properties": {
+        "id": 8037972709,
+        "name": "Portal del Sur",
+        "route_ref": "10-2, 10-3, 10-4, 579, G501",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1650579,
+          4.6000739
+        ]
+      },
+      "properties": {
+        "id": 8037972710,
+        "name": "Br. Olarte",
+        "route_ref": "10-1, G502, G505",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1642313,
+          4.6017147
+        ]
+      },
+      "properties": {
+        "id": 8037972711,
+        "name": "Urb. Olarte",
+        "route_ref": "10-1, 166, E16A, G501",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1630358,
+          4.6030228
+        ]
+      },
+      "properties": {
+        "id": 8037972712,
+        "name": "Urb. Olarte",
+        "route_ref": "111, 731, C135, G501, G502",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.162006,
+          4.5973926
+        ]
+      },
+      "properties": {
+        "id": 8037972713,
+        "name": "Br. Villa del Río",
+        "route_ref": "10-1, 10-2, 10-3, 111, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1619033,
+          4.5941178
+        ]
+      },
+      "properties": {
+        "id": 8037972714,
+        "name": "Br. Rafael Escamilla",
+        "route_ref": "10-3, C135, C15, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1616301,
+          4.594162
+        ]
+      },
+      "properties": {
+        "id": 8037972715,
+        "name": "Br. Rafael Escamilla",
+        "route_ref": "10-1, 579, E16A, G504",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1641075,
+          4.5961125
+        ]
+      },
+      "properties": {
+        "id": 8037972716,
+        "name": "Estación Perdomo",
+        "route_ref": "10-3, 111, G504, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1662604,
+          4.5955702
+        ]
+      },
+      "properties": {
+        "id": 8037972717,
+        "name": "Estación Perdomo",
+        "route_ref": "C135, G502, G503",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1672458,
+          4.5944111
+        ]
+      },
+      "properties": {
+        "id": 8037972718,
+        "name": "Br. Barlovento",
+        "route_ref": "10-2, E16A, G502",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1673625,
+          4.5939991
+        ]
+      },
+      "properties": {
+        "id": 8037972719,
+        "name": "Br. Barlovento",
+        "route_ref": "10-1, 10-2, 10-3, G502",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1689386,
+          4.5950349
+        ]
+      },
+      "properties": {
+        "id": 8037972720,
+        "name": "Alcaldía Local Ciudad Bolívar",
+        "route_ref": "10-1, 10-4, C15, G502",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1688639,
+          4.5947835
+        ]
+      },
+      "properties": {
+        "id": 8037972721,
+        "name": "Br. Barlovento",
+        "route_ref": "C15, G503, G505",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.168976,
+          4.5932729
+        ]
+      },
+      "properties": {
+        "id": 8037972722,
+        "name": "Br. Galicia",
+        "route_ref": "10-4, C135, G505",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1689363,
+          4.5918136
+        ]
+      },
+      "properties": {
+        "id": 8037972723,
+        "name": "Br. Barlovento",
+        "route_ref": "10-4, G501, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1679766,
+          4.5914552
+        ]
+      },
+      "properties": {
+        "id": 8037972724,
+        "name": "Br. Galicia",
+        "route_ref": "10-1, C15, G501, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1678669,
+          4.5913458
+        ]
+      },
+      "properties": {
+        "id": 8037972725,
+        "name": "Br. Galicia",
+        "route_ref": "10-3, 10-4, 166, G501, G503",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1673835,
+          4.5915296
+        ]
+      },
+      "properties": {
+        "id": 8037972726,
+        "name": "Br. Barlovento",
+        "route_ref": "C135, E16A, G502, G503, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1672528,
+          4.5917368
+        ]
+      },
+      "properties": {
+        "id": 8037972727,
+        "name": "Urb. Barlovento",
+        "route_ref": "10-3, 579, G501, G503, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1719111,
+          4.5960124
+        ]
+      },
+      "properties": {
+        "id": 8037972728,
+        "name": "Portal del Sur",
+        "route_ref": "10-1, 166, G501, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1752782,
+          4.5955841
+        ]
+      },
+      "properties": {
+        "id": 8037972729,
+        "name": "Br. La Estancia",
+        "route_ref": "10-1, 10-4",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1753389,
+          4.5954259
+        ]
+      },
+      "properties": {
+        "id": 8037972730,
+        "name": "Br. La Estancia",
+        "route_ref": "10-4, G501, G505, G512, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1746897,
+          4.5945042
+        ]
+      },
+      "properties": {
+        "id": 8037972731,
+        "name": "Br. La Estancia",
+        "route_ref": "10-3, 10-4, 166, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1740733,
+          4.5944646
+        ]
+      },
+      "properties": {
+        "id": 8037972732,
+        "name": "Br. La Estancia",
+        "route_ref": "G501, G502, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.172715,
+          4.5935007
+        ]
+      },
+      "properties": {
+        "id": 8037972733,
+        "name": "Br. La Estancia",
+        "route_ref": "166, 579, G504",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.172572,
+          4.5921969
+        ]
+      },
+      "properties": {
+        "id": 8037972734,
+        "name": "Br. La Estancia",
+        "route_ref": "10-3, 731, G501, G503",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1731056,
+          4.5919636
+        ]
+      },
+      "properties": {
+        "id": 8037972735,
+        "name": "Br. La Estancia",
+        "route_ref": "10-4, C15, G503, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1734619,
+          4.591891
+        ]
+      },
+      "properties": {
+        "id": 8037972736,
+        "name": "Br. La Estancia",
+        "route_ref": "166, C15",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1726739,
+          4.5909293
+        ]
+      },
+      "properties": {
+        "id": 8037972737,
+        "name": "Br. La Primavera I",
+        "route_ref": "111, C15, E16A, G505",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.173012,
+          4.5901854
+        ]
+      },
+      "properties": {
+        "id": 8037972738,
+        "name": "Br. Galicia",
+        "route_ref": "731, G505",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.171137,
+          4.5916629
+        ]
+      },
+      "properties": {
+        "id": 8037972739,
+        "name": "Br. Galicia",
+        "route_ref": "10-4, 111, 166, E16A, G502",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1758254,
+          4.597642
+        ]
+      },
+      "properties": {
+        "id": 8037972740,
+        "name": "Terminal del Sur",
+        "route_ref": "10-2, G501",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.176663,
+          4.5966812
+        ]
+      },
+      "properties": {
+        "id": 8037972741,
+        "name": "Br. La Estancia",
+        "route_ref": "10-1, 10-2, 731, C135, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.178473,
+          4.5944183
+        ]
+      },
+      "properties": {
+        "id": 8037972743,
+        "name": "Br. La Estancia Ciprés de la Llanada",
+        "route_ref": "10-4, 579, C15, G504, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1785692,
+          4.5941513
+        ]
+      },
+      "properties": {
+        "id": 8037972744,
+        "name": "Br. San Isidro",
+        "route_ref": "10-3, 10-4, 731, G505",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1792857,
+          4.5978568
+        ]
+      },
+      "properties": {
+        "id": 8037972745,
+        "name": "Hospital Pablo VI Bosa",
+        "route_ref": "10-3, 579, 731, G505, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1803999,
+          4.5976999
+        ]
+      },
+      "properties": {
+        "id": 8037972746,
+        "name": "Centro Comunitario Bosa",
+        "route_ref": "166, G505",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1807146,
+          4.5984075
+        ]
+      },
+      "properties": {
+        "id": 8037972747,
+        "name": "Centro Comunitario Bosa",
+        "route_ref": "166, G504",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1814479,
+          4.59707
+        ]
+      },
+      "properties": {
+        "id": 8037972748,
+        "name": "Br. La Estación",
+        "route_ref": "G505, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1780777,
+          4.5997036
+        ]
+      },
+      "properties": {
+        "id": 8037972749,
+        "name": "Barrio La Estancia",
+        "route_ref": "C15, G502",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Mantenimiento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1793623,
+          4.6027026
+        ]
+      },
+      "properties": {
+        "id": 8037972750,
+        "name": "Br. La Estancia",
+        "route_ref": "10-1, 111, C15, G501, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1791127,
+          4.6028737
+        ]
+      },
+      "properties": {
+        "id": 8037972751,
+        "name": "Br. Villa Nhora",
+        "route_ref": "10-3, G504",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1808212,
+          4.6068681
+        ]
+      },
+      "properties": {
+        "id": 8037972752,
+        "name": "Urb. La Capilla",
+        "route_ref": "10-1, 10-4, 111, 731, E16A",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1805247,
+          4.6068681
+        ]
+      },
+      "properties": {
+        "id": 8037972753,
+        "name": "Br. José Antonio Galán",
+        "route_ref": "10-4, E16A",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1795157,
+          4.6103415
+        ]
+      },
+      "properties": {
+        "id": 8037972754,
+        "name": "Urb. Clarelandia del Sur",
+        "route_ref": "10-1, 10-3, 111",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1801581,
+          4.6097427
+        ]
+      },
+      "properties": {
+        "id": 8037972755,
+        "name": "Urb. Clarelandia del Sur",
+        "route_ref": "C15, G501, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1823581,
+          4.6077079
+        ]
+      },
+      "properties": {
+        "id": 8037972756,
+        "name": "Br. Bosa",
+        "route_ref": "10-2, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1825765,
+          4.607555
+        ]
+      },
+      "properties": {
+        "id": 8037972757,
+        "name": "Br. Bosa",
+        "route_ref": "10-2, 10-3, 731, E16A",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1825089,
+          4.6073191
+        ]
+      },
+      "properties": {
+        "id": 8037972758,
+        "name": "Br. La Capilla",
+        "route_ref": "166, C135, E16A, G503, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1827013,
+          4.6072284
+        ]
+      },
+      "properties": {
+        "id": 8037972759,
+        "name": "Br. La Capilla",
+        "route_ref": "10-4, G502",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Desvío temporal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1829187,
+          4.606322
+        ]
+      },
+      "properties": {
+        "id": 8037972760,
+        "name": "C.R. La Capilla",
+        "route_ref": "166, G501, G503, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1823856,
+          4.605223
+        ]
+      },
+      "properties": {
+        "id": 8037972761,
+        "name": "Br. Bosa Las Terrazas",
+        "route_ref": "10-1, 10-2, 166, G504",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1835158,
+          4.6073536
+        ]
+      },
+      "properties": {
+        "id": 8037972762,
+        "name": "Pl. de Mercado Bosa Centro",
+        "route_ref": "10-3, 10-4, 111",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Mantenimiento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1837183,
+          4.6076614
+        ]
+      },
+      "properties": {
+        "id": 8037972763,
+        "name": "Pl. de Mercado Bosa Centro",
+        "route_ref": "166, G503, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Desvío temporal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1856625,
+          4.6077353
+        ]
+      },
+      "properties": {
+        "id": 8037972764,
+        "name": "Colegio Nuestra Señora de Nazareth",
+        "route_ref": "G501, G505",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1855637,
+          4.6076653
+        ]
+      },
+      "properties": {
+        "id": 8037972765,
+        "name": "CED Los Andes",
+        "route_ref": "10-2, 10-3, 579, 731",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.184924,
+          4.6076109
+        ]
+      },
+      "properties": {
+        "id": 8037972766,
+        "name": "Zona Recreativa La Avenida Bosa",
+        "route_ref": "10-4, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1848018,
+          4.6073906
+        ]
+      },
+      "properties": {
+        "id": 8037972767,
+        "name": "Zona Recreativa La Avenida Bosa",
+        "route_ref": "10-1, 111, 731, G504, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1846561,
+          4.6070614
+        ]
+      },
+      "properties": {
+        "id": 8037972768,
+        "name": "Zona Recreativa La Avenida Bosa",
+        "route_ref": "166, C135, G501, G503, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1842011,
+          4.6060246
+        ]
+      },
+      "properties": {
+        "id": 8037972769,
+        "name": "Zona Recreativa La Avenida Bosa",
+        "route_ref": "10-1, 10-3, 731, G512, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1856053,
+          4.6088603
+        ]
+      },
+      "properties": {
+        "id": 8037972770,
+        "name": "Monasterio de la Visitación",
+        "route_ref": "166, G503, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Desvío temporal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.186336,
+          4.6099515
+        ]
+      },
+      "properties": {
+        "id": 8037972771,
+        "name": "Colegio Inmaculado Corazón de María",
+        "route_ref": "10-3, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.185171,
+          4.609866
+        ]
+      },
+      "properties": {
+        "id": 8037972772,
+        "name": "Pl. de Mercado Bosa Centro",
+        "route_ref": "579, 731, G503",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1838266,
+          4.6099023
+        ]
+      },
+      "properties": {
+        "id": 8037972773,
+        "name": "Parque Central de Bosa",
+        "route_ref": "10-2, C15, G505, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1830751,
+          4.6096534
+        ]
+      },
+      "properties": {
+        "id": 8037972774,
+        "name": "Br. La Sultana del Sur",
+        "route_ref": "10-3, C15",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1837174,
+          4.6104285
+        ]
+      },
+      "properties": {
+        "id": 8037972775,
+        "name": "Colegio Claretiano",
+        "route_ref": "579, G504",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1825706,
+          4.6117167
+        ]
+      },
+      "properties": {
+        "id": 8037972776,
+        "name": "Colegio Claretiano",
+        "route_ref": "10-1, 166, 731, G503",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1826356,
+          4.6123907
+        ]
+      },
+      "properties": {
+        "id": 8037972777,
+        "name": "Colegio Claretiano",
+        "route_ref": "G505, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1819361,
+          4.610247
+        ]
+      },
+      "properties": {
+        "id": 8037972778,
+        "name": "Urb. Clarelandia",
+        "route_ref": "166, 731, G502",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Desvío temporal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.18178,
+          4.6103948
+        ]
+      },
+      "properties": {
+        "id": 8037972779,
+        "name": "Urb. Clarelandia",
+        "route_ref": "10-4, G501",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1791015,
+          4.6104077
+        ]
+      },
+      "properties": {
+        "id": 8037972780,
+        "name": "Br. José Antonio Galán",
+        "route_ref": "10-2, 731, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1794656,
+          4.6100785
+        ]
+      },
+      "properties": {
+        "id": 8037972781,
+        "name": "Br. José Antonio Galán",
+        "route_ref": "10-3, 579, 731, C15",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1775751,
+          4.61174
+        ]
+      },
+      "properties": {
+        "id": 8037972782,
+        "name": "Br. Roma",
+        "route_ref": "10-1, 579, G502, G503, G504",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Desvío temporal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.177341,
+          4.6119707
+        ]
+      },
+      "properties": {
+        "id": 8037972783,
+        "name": "Br. Roma",
+        "route_ref": "G501, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1774841,
+          4.612077
+        ]
+      },
+      "properties": {
+        "id": 8037972784,
+        "name": "Br. Class",
+        "route_ref": "166, C135, G504, G512, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1773647,
+          4.6121925
+        ]
+      },
+      "properties": {
+        "id": 8037972785,
+        "name": "Br. Class",
+        "route_ref": "10-1, 10-3, 731, G505",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.175924,
+          4.6135455
+        ]
+      },
+      "properties": {
+        "id": 8037972786,
+        "name": "Br. Class",
+        "route_ref": "10-2, 10-3, 166",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1755339,
+          4.6139006
+        ]
+      },
+      "properties": {
+        "id": 8037972787,
+        "name": "Br. Class",
+        "route_ref": "10-3, 731, C15, G501",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1753753,
+          4.6137555
+        ]
+      },
+      "properties": {
+        "id": 8037972788,
+        "name": "CAI Roma",
+        "route_ref": "166, C135",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1738436,
+          4.6136596
+        ]
+      },
+      "properties": {
+        "id": 8037972789,
+        "name": "Br. Roma",
+        "route_ref": "166, C135, G501",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1741037,
+          4.6138488
+        ]
+      },
+      "properties": {
+        "id": 8037972790,
+        "name": "Br. Roma",
+        "route_ref": "579, E16A, G503, G505",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1741661,
+          4.6142091
+        ]
+      },
+      "properties": {
+        "id": 8037972791,
+        "name": "Br. Casablanca",
+        "route_ref": "10-2, G512, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.171433,
+          4.6136129
+        ]
+      },
+      "properties": {
+        "id": 8037972792,
+        "name": "Br. Casablanca",
+        "route_ref": "10-2, 111, 731, G503, G504",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1706269,
+          4.6134108
+        ]
+      },
+      "properties": {
+        "id": 8037972793,
+        "name": "Br. Catalina",
+        "route_ref": "10-1, 10-4, 166, C135, G503",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.170333,
+          4.6134574
+        ]
+      },
+      "properties": {
+        "id": 8037972794,
+        "name": "Br. Catalina",
+        "route_ref": "10-1, 10-2, 10-3, 731, E16A",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1694878,
+          4.613841
+        ]
+      },
+      "properties": {
+        "id": 8037972795,
+        "name": "Br. Pastrana",
+        "route_ref": "10-1, 10-2, C135, G501, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1663569,
+          4.6140432
+        ]
+      },
+      "properties": {
+        "id": 8037972796,
+        "name": "Br. Catalina",
+        "route_ref": "111, G501",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1650723,
+          4.6144916
+        ]
+      },
+      "properties": {
+        "id": 8037972797,
+        "name": "Colegio Giraldilla",
+        "route_ref": "10-1, 10-2, 10-4, 111, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Mantenimiento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1653531,
+          4.6144346
+        ]
+      },
+      "properties": {
+        "id": 8037972798,
+        "name": "Colegio Giraldilla",
+        "route_ref": "111, 166, 579, G504, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1648133,
+          4.5885017
+        ]
+      },
+      "properties": {
+        "id": 9586980516,
+        "name": "Paradero CL 63 Sur - KR 86",
+        "route_ref": "10-1, G512",
+        "network": "sitp",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1959267,
+          4.6132648
+        ]
+      },
+      "properties": {
+        "id": 9708377464,
+        "name": "Paradero CL 63 Sur - KR 94",
+        "route_ref": "111, 579, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1895395,
+          4.6169548
+        ]
+      },
+      "properties": {
+        "id": 9708377471,
+        "name": "Paradero Av. C. de Cali - KR 94",
+        "route_ref": "10-1, C15, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1894187,
+          4.6167338
+        ]
+      },
+      "properties": {
+        "id": 9708377472,
+        "name": "Paradero CL 63 Sur - KR 89",
+        "route_ref": "10-2, 10-3, 111, 166, G502",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1877436,
+          4.6184387
+        ]
+      },
+      "properties": {
+        "id": 9708377475,
+        "name": "Paradero CL 65 Sur - KR 86",
+        "route_ref": "10-2, 166",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1877674,
+          4.6181333
+        ]
+      },
+      "properties": {
+        "id": 9708377476,
+        "name": "Paradero CL 73 Sur - KR 94",
+        "route_ref": "10-3, 111, E16A, G501",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.2023747,
+          4.6113118
+        ]
+      },
+      "properties": {
+        "id": 9708377503,
+        "name": "Paradero Av. C. de Cali - KR 94",
+        "route_ref": "10-2, 10-3, 10-4",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1744008,
+          4.6162097
+        ]
+      },
+      "properties": {
+        "id": 11113162542,
+        "name": "Pq. Villa Anita",
+        "route_ref": "10-4, C15, G512, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1747269,
+          4.6168718
+        ]
+      },
+      "properties": {
+        "id": 11113162543,
+        "name": "Br. Casablanca Sur",
+        "route_ref": "10-2, E16A",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1738811,
+          4.6157304
+        ]
+      },
+      "properties": {
+        "id": 11113162544,
+        "name": "Br. Alfonso López Michelsen",
+        "route_ref": "579, G504, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.174113,
+          4.615091
+        ]
+      },
+      "properties": {
+        "id": 11113162545,
+        "name": "Av. 1 de Mayo",
+        "route_ref": "G502, G503",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1739879,
+          4.614911
+        ]
+      },
+      "properties": {
+        "id": 11113162546,
+        "name": "Av. 1 de Mayo",
+        "route_ref": "10-4, 731, E16A",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.16505,
+          4.5960232
+        ]
+      },
+      "properties": {
+        "id": 11430305714,
+        "name": "Paradero Av. C. de Cali - KR 80",
+        "route_ref": "166, G501, G502, G503, G512",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.2060643,
+          4.6070258
+        ]
+      },
+      "properties": {
+        "id": 12279011670,
+        "name": "Paradero CL 65 Sur - KR 89",
+        "route_ref": "10-4, 111, E16A, G501",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1892901,
+          4.6201204
+        ]
+      },
+      "properties": {
+        "id": 13370956401,
+        "name": "CL 62 Sur - KR 86 B",
+        "route_ref": "166, 731, C135, G501, G502",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1909378,
+          4.6224176
+        ]
+      },
+      "properties": {
+        "id": 13381620901,
+        "name": "KR 87C - CL 62 B Sur",
+        "route_ref": "10-2, 111, 579, G505",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Mantenimiento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.161,
+          4.6366725
+        ]
+      },
+      "properties": {
+        "id": 13394060724,
+        "name": "Paradero CL 59 Sur - KR 86",
+        "route_ref": "10-4, G501, G504, P24",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1912802,
+          4.6222982
+        ]
+      },
+      "properties": {
+        "id": 13470571601,
+        "name": "Kra 87 C - CL 62C sur",
+        "route_ref": "10-1, C135, G502",
+        "network": "SITP",
+        "operator": "Transmilenio",
+        "horario": "Lun-Sáb: 04:00am - 11:00pm, Dom: 05:00am - 10:00pm",
+        "estado": "Operativo"
+      }
+    }
+  ]
+}

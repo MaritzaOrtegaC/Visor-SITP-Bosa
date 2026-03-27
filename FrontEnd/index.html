@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visor SITP - Bosa</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Sidebar Container -->
+    <div id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <h1>Datos SITP Bosa</h1>
+            <p>Explora la red de transporte en tu localidad</p>
+        </div>
+
+        <div class="sidebar-content">
+            <!-- Tabs -->
+            <div class="tabs">
+                <button class="tab-button active" onclick="openTab(event, 'infoBox')">Información General</button>
+                <button class="tab-button" onclick="openTab(event, 'stationBox')">Estación Seleccionada</button>
+            </div>
+
+            <!-- Tab Content: General Info -->
+            <div id="infoBox" class="tab-content active">
+                <div class="card">
+                    <h2>📍 Localidad de Bosa</h2>
+                    <p>Bosa es la localidad número 7 del Distrito Capital de Bogotá. Se encuentra ubicada en el suroccidente de la ciudad, destacándose por su rápido crecimiento urbano y comercial.</p>
+                    <p>El sistema SITP garantiza la conectividad de los habitantes con el resto de Bogotá mediante una amplia red de paraderos.</p>
+                    <a href="https://es.wikipedia.org/wiki/Bosa" target="_blank" class="external-link">Ver más en Wikipedia ↗</a>
+                </div>
+                
+                <div class="card stat-card">
+                    <h3>Total Paraderos</h3>
+                    <div id="totalStops" class="stat-number">...</div>
+                </div>
+            </div>
+
+            <!-- Tab Content: Station Details -->
+            <div id="stationBox" class="tab-content" style="display: none;">
+                <div class="card" id="stationDetails">
+                    <div class="empty-state">
+                        <span class="icon">🚌</span>
+                        <p>Haz clic en un paradero del mapa para ver los detalles.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="list-container">
+                <h3>Lista de Paraderos</h3>
+                <div id="stationList" class="station-list">
+                    <!-- JS will populate this -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Map Container -->
+    <div id="map"></div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- Turf JS for spatial operations -->
+    <script src="https://unpkg.com/@turf/turf@6/turf.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/app.js?v=2"></script>
+
+</body>
+</html>
